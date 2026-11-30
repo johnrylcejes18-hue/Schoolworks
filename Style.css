@@ -79,8 +79,6 @@ background:#21262d;color:#e6edf3;border:1px solid #444c56;
 padding:8px 12px;font-family:inherit;font-size:12px;cursor:pointer
 }
 .btn:hover{background:#30363d}
-.btn-hi{background:#1b3b24;border-color:#2ea043;color:#aff5b4}
-.btn-hi:hover{background:#234c2e}
 
 .link-list{display:flex;flex-direction:column;gap:8px}
 .ext-link{
