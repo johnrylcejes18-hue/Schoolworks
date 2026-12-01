@@ -70,9 +70,12 @@ background:#21262d;color:#e6edf3;border:1px solid #444c56;
 padding:8px 12px;font-family:inherit;font-size:12px;cursor:pointer
 }
 .btn:hover{background:#30363d}
+.case-study-link{display:inline-block;align-self:flex-start;text-decoration:none}
+.case-study-link:focus-visible{outline:2px solid #79c0ff;outline-offset:2px}
 
 .link-list{display:flex;flex-direction:column;gap:8px}
 .ext-link{
 display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;
 background:#0d1117;border:1px solid #2b313a;padding:10px 12px;
 text-decoration:none;color:#e6edf3;font-size:12px
+}
